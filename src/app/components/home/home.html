@@ -1,0 +1,33 @@
+<div class="home-grid" style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 100px; padding: 120px 10%; align-items: center;">
+  <section class="hero-content">
+    <h1 style="font-size: 7.5rem; line-height: 0.85; margin: 0; font-family: 'Playfair Display'; font-style: italic;">
+      Digital <br><span style="color: var(--gold-leaf);">Mastery.</span>
+    </h1>
+    <p style="color: var(--platinum); margin-top: 50px; font-size: 1.3rem; line-height: 1.8; max-width: 500px; opacity: 0.9;">
+      Welcome to the Executive Suite. We synchronize remote intelligence across your global landscape, providing a single source of truth for high-stakes enterprise operations.
+    </p>
+    <button class="premium-btn" style="margin-top: 60px;">Explore Portfolio</button>
+  </section>
+
+  <div class="visual-frame" style="border: 1px solid var(--gold-leaf); padding: 25px;">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000"
+         style="width: 100%; filter: contrast(1.1) brightness(0.8); display: block;">
+  </div>
+</div>
+
+<section style="padding: 100px 10%;">
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--glass-border); padding-bottom: 30px; margin-bottom: 60px;">
+    <h2 style="font-size: 0.9rem; letter-spacing: 12px; color: var(--gold-leaf); text-transform: uppercase; margin: 0;">Latest Intelligence</h2>
+    <span style="color: var(--platinum); font-size: 0.7rem; letter-spacing: 4px; opacity: 0.5;">LIVE DATA STREAM</span>
+  </div>
+
+  <div class="updates-list">
+    @for (post of latestPosts$ | async; track post.id) {
+      <div style="display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 50px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding: 45px 0;">
+        <span style="color: var(--gold-leaf); font-size: 0.75rem; font-weight: 600;">№ {{ post.id }}</span>
+        <h3 style="margin: 0; font-size: 1.6rem; letter-spacing: 3px; color: #fff;">{{ post.title | uppercase }}</h3>
+        <button class="premium-btn" style="padding: 10px 25px; font-size: 0.6rem; letter-spacing: 2px;">Details</button>
+      </div>
+    }
+  </div>
+</section>

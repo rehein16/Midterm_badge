@@ -1,0 +1,23 @@
+/* src/app/components/about/about.css */
+.about-container {
+  padding: 120px 20%;
+  text-align: center;
+  background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+}
+
+.legacy-text {
+  color: #888;
+  font-size: 1.3rem;
+  line-height: 2.2;
+  font-weight: 300;
+  margin: 40px 0;
+}
+
+.status-badge {
+  display: inline-block;
+  border: 1px solid var(--gold-leaf);
+  padding: 10px 20px;
+  font-size: 0.7rem;
+  letter-spacing: 5px;
+  color: var(--gold-leaf);
+}

@@ -1,0 +1,28 @@
+/* src/app/components/contact/contact.css */
+.contact-layout {
+  padding: 100px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 120px;
+}
+
+.preview-box {
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.input-luxury {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--glass-border);
+  color: #fff;
+  padding: 20px 0;
+  width: 100%;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}

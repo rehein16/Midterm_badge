@@ -1,0 +1,52 @@
+<div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 120px; padding: 120px 10%;">
+  <section class="enquiry-form">
+    <h2 style="font-size: 3.5rem; font-family: 'Playfair Display'; font-style: italic; margin-bottom: 60px; color: #fff;">
+      Request <br><span style="color: var(--gold-leaf);">Consultation.</span>
+    </h2>
+
+    <form (ngSubmit)="onSubmit()" style="display: grid; gap: 40px;">
+      <div class="input-group">
+        <label style="display: block; color: var(--gold-leaf); font-size: 0.65rem; letter-spacing: 5px; margin-bottom: 15px;">EXECUTIVE IDENTITY</label>
+        <input type="text" [(ngModel)]="contactData.name" name="name"
+               placeholder="Full Legal Name"
+               style="background: transparent; border: none; border-bottom: 1px solid var(--glass-border); color: #fff; width: 100%; padding: 15px 0; font-size: 1.2rem; letter-spacing: 2px;">
+      </div>
+
+      <div class="input-group">
+        <label style="display: block; color: var(--gold-leaf); font-size: 0.65rem; letter-spacing: 5px; margin-bottom: 15px;">DIGITAL COORDINATES</label>
+        <input type="email" [(ngModel)]="contactData.email" name="email"
+               placeholder="corporate@domain.com"
+               style="background: transparent; border: none; border-bottom: 1px solid var(--glass-border); color: #fff; width: 100%; padding: 15px 0; font-size: 1.2rem; letter-spacing: 2px;">
+      </div>
+
+      <div class="input-group">
+        <label style="display: block; color: var(--gold-leaf); font-size: 0.65rem; letter-spacing: 5px; margin-bottom: 15px;">CONSULTATION DETAILS</label>
+        <textarea [(ngModel)]="contactData.message" name="message"
+                  placeholder="Outline your strategic requirements..."
+                  style="background: transparent; border: none; border-bottom: 1px solid var(--glass-border); color: #fff; width: 100%; padding: 15px 0; font-size: 1.2rem; min-height: 100px;"></textarea>
+      </div>
+
+      <button type="submit" class="premium-btn" style="width: fit-content;">TRANSMIT ENQUIRY</button>
+    </form>
+  </section>
+
+  <aside class="luxury-card" style="background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; justify-content: center; padding: 60px; border-left: 2px solid var(--gold-leaf);">
+    <h3 style="color: var(--gold-leaf); font-size: 0.75rem; letter-spacing: 8px; text-transform: uppercase; margin-bottom: 50px;">Dossier Preview</h3>
+
+    <div style="display: grid; gap: 40px;">
+      <div>
+        <small style="color: var(--gold-leaf); letter-spacing: 3px; font-size: 0.6rem;">IDENTITY</small>
+        <p style="font-size: 2.2rem; color: #fff; font-family: 'Playfair Display'; font-style: italic; margin-top: 10px;">{{ contactData.name | uppercase }}</p>
+      </div>
+
+      <div>
+        <small style="color: var(--gold-leaf); letter-spacing: 3px; font-size: 0.6rem;">COORDINATES</small>
+        <p style="color: var(--platinum); margin-top: 10px; font-size: 1rem; opacity: 0.7;">{{ contactData.email }}</p>
+      </div>
+
+      <div style="background: rgba(255, 255, 255, 0.03); padding: 30px; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <p style="color: var(--platinum); font-style: italic; line-height: 2; margin: 0; opacity: 0.8;">"{{ contactData.message }}"</p>
+      </div>
+    </div>
+  </aside>
+</div>

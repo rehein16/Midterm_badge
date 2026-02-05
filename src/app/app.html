@@ -1,0 +1,15 @@
+<div class="luxury-shell">
+  <nav class="luxury-nav" style="display: flex; justify-content: space-between; align-items: center; padding: 40px 10%; border-bottom: 1px solid var(--glass-border);">
+    <div style="font-family: 'Playfair Display'; font-size: 1.8rem; color: var(--gold-leaf); letter-spacing: 10px; font-weight: 700;">MAISON</div>
+    <div class="nav-links">
+      <a routerLink="/home" routerLinkActive="active-page" style="margin-left: 40px; text-decoration: none; color: #666; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 4px;">Home</a>
+      <a routerLink="/about" routerLinkActive="active-page" style="margin-left: 40px; text-decoration: none; color: #666; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 4px;">About</a>
+      <a routerLink="/services" routerLinkActive="active-page" style="margin-left: 40px; text-decoration: none; color: #666; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 4px;">Services</a>
+      <a routerLink="/contact" routerLinkActive="active-page" style="margin-left: 40px; text-decoration: none; color: #666; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 4px;">Contact</a>
+    </div>
+  </nav>
+
+  <main style="padding: 0 10%;">
+    <router-outlet></router-outlet>
+  </main>
+</div>

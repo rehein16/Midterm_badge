@@ -1,0 +1,33 @@
+<div class="premium-container">
+  <span class="section-label">{{ 'Institutional Heritage' | uppercase }}</span>
+  <h1 style="font-weight: 200; letter-spacing: 10px;">THE LEGACY PORTAL</h1>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+    <section>
+      <h3 style="color: var(--ap-gold); letter-spacing: 3px;">OUR VISION</h3>
+      <p style="line-height: 1.8; color: #aaa; font-size: 0.9rem;">
+        This "Maison" edition represents the pinnacle of community infrastructure.
+        Engineered with Angular 21, it serves as a digital concierge, bridging the gap
+        between complex data streams and executive-level user experiences.
+      </p>
+    </section>
+
+    <section>
+      <h3 style="color: var(--ap-gold); letter-spacing: 3px;">INFRASTRUCTURE</h3>
+      <p style="line-height: 1.8; color: #aaa; font-size: 0.9rem;">
+        Utilizing a shared singleton architecture, our DataService ensures
+        integrity through RxJS Observables and intelligent caching with
+        shareReplay.
+      </p>
+    </section>
+  </div>
+
+  <hr style="margin: 60px 0; border: 0; border-top: 1px solid rgba(197, 160, 89, 0.1);">
+
+  <div style="text-align: center;">
+    <p style="font-size: 0.75rem; letter-spacing: 4px;">
+      SYSTEM AUTHENTICATED: {{ today | date:'fullDate' | uppercase }}
+    </p>
+    <button class="btn-premium">Download Manifesto</button>
+  </div>
+</div>
